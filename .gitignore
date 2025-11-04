@@ -1,0 +1,58 @@
+# Confidential Data - DO NOT COMMIT
+images/
+annotations/
+test_set
+mock_test
+Project/
+
+# Legacy code (optional - uncomment to exclude)
+# legacy/
+
+# Model weights
+*.pth
+*.ckpt
+*.h5
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Logs and outputs
+*.log
+outputs/
+results/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*_copy.py
+*.bak
+*.backup
+
+
