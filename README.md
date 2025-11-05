@@ -1,4 +1,4 @@
-# Cancer Cell Detection Project
+# Cancer Cell Detection & Segmentation Project
 
 A deep learning project for automated detection and classification of cancer cells in histopathology images using Faster R-CNN with ResNet34 backbone.
 
